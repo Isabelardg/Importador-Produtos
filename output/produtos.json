@@ -1,0 +1,20 @@
+[
+    {
+        "nome": "Pizza Calabresa",
+        "preco": 35.0,
+        "estoque": 10,
+        "categoria": "Pizza"
+    },
+    {
+        "nome": "Pizza Frango",
+        "preco": 40.0,
+        "estoque": 5,
+        "categoria": "Pizza"
+    },
+    {
+        "nome": "Refrigerante",
+        "preco": 8.5,
+        "estoque": 20,
+        "categoria": "Bebida"
+    }
+]
